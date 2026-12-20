@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Pixel Police",
+  "description": "Inspect purchase hits for repeat IDs in the current DevTools session. Local GA4, Meta and Google Ads diagnostics.",
+  "version": "1.0.0",
+  "devtools_page": "devtools.html",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'"
+  },
+  "icons": {
+    "128": "badge.png"
+  }
+}

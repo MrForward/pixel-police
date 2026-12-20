@@ -1,0 +1,32 @@
+{
+  "name": "pixel-police",
+  "version": "1.0.0",
+  "description": "Check GA4 and Meta for repeated purchase hits and trace Google Ads conversions locally.",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "dev": "vite",
+    "build": "node build.mjs",
+    "check": "node bin/check.mjs",
+    "extension": "node pack.mjs",
+    "record": "node qa/record.mjs",
+    "smoke": "node qa/web.mjs",
+    "extension-test": "node qa/extension.mjs"
+  },
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/silkscreen": "^5.3.1",
+    "@phosphor-icons/react": "^2.1.10",
+    "fflate": "^0.8.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.4"
+  }
+}

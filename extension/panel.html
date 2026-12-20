@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><title>Pixel Police</title
+  ><link rel="stylesheet" href="panel.css" />
+  <header>
+    <div><strong>Pixel Police</strong><span id="state">Ready</span></div>
+    <nav>
+      <button id="start">Start capture</button><button id="clear">Clear</button
+      ><button id="export" disabled>Save report</button>
+    </nav>
+  </header>
+  <p id="help">
+    Start capture before a test checkout, then return here. Only the inspected
+    tab is monitored. Close DevTools or clear to discard.
+  </p>
+  <main id="result" aria-live="polite"></main>
+  <footer>
+    Browser requests only · 2xx responses do not prove a conversion was counted.
+    Deduplication may apply. No server events.
+  </footer>
+  <script type="module" src="panel.js"></script>
+</html>
